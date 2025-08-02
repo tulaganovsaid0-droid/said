@@ -1,0 +1,49 @@
+.lol{
+    text-align: center;
+    color: blueviolet;
+    background-color: aqua;
+}
+.dew{
+color: brown;
+}
+.mars{
+color: green;
+}
+.por{
+color: red;
+}
+.rol{
+color: yellow;
+}
+.said{
+color: green;
+}
+.mas{
+    color: black;
+}
+.gool{
+color: black;
+background-color: yellow;
+text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #d9b3ff;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: orange;
+    color: black;
+}
+.sad{
+color: green;
+}
